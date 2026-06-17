@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+pinecone_id_counter.txt
+failed_candidates.jsonl
